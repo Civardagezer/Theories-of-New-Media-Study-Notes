@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ENMD345 Çalışma Masası</title>
-<meta name="claude:search" content="New Media Theories dersi için Türkçe sınav çalışma sitesi. Açılışta Vize ve Final kutuları var; iki bölümde de kartlar, notlar, alıştırmalar, testler, simülasyon, soru taktiği ve sözlük bulunur; vizede piksel savaş oyunu da var. Final W09–W13 haftalarını kapsar. Study site, flashcards, quiz.">
+<meta name="claude:search" content="New Media Theories dersi için Türkçe sınav çalışma sitesi. Açılışta Vize ve Final kutuları var; iki bölümde de kartlar, notlar, alıştırmalar, testler, simülasyon, soru taktiği ve sözlük bulunur; vizede piksel savaş oyunu da var. Final W09–W14 haftalarını kapsar. Study site, flashcards, quiz.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -15486,10 +15486,10 @@ const TD={
 <script>
 /* Final verisi: kısa yazım -> sitenin veri biçimi */
 const FD={W:[],KC:{},GR:{},FM:{},TD:{},SIM:{easy:[],medium:[],hard:[]},T2:{}};
-const fq=(a,w)=>({p:a[0],q:a[1],qt:a[2],o:a[3],a:0,e:a[4],w});
+const fq=(a,w)=>({p:a[0],q:a[1],qt:a[2],o:a[3],a:0,e:a[4],s:a[5],w});
 const fb=b=>typeof b==="string"?{t:"note",x:b}:Array.isArray(b)?{t:"ul",i:b}:b.f?{t:"flow",i:b.f}:{t:"tbl",h:b.h,r:b.r};
 function FW(d){
-  FD.W.push({n:d.n,en:d.en,tr:d.tr,src:d.src,big:d.big,
+  FD.W.push({n:d.n,light:!!d.light,en:d.en,tr:d.tr,src:d.src,big:d.big,
     sec:d.sec.map(([p,en,tr,b])=>({p:String(p),en,tr,b:b.map(fb)})),
     cards:d.terms.map(([f,tr,b,p])=>({f,tr,b,p})),
     match:d.match.map(([t,pairs])=>({t,pairs})),
@@ -16342,6 +16342,54 @@ FS("hard",13,
 [16,"How does Crawford's planetary factory extend Terranova's idea of hidden labor?","Crawford'un gezegen fabrikası Terranova'nın gizli emek fikrini nasıl genişletir?",["It adds miners, warehouse workers and low-wage annotators to the unpaid activity of users","It removes workers from the picture, since machines now complete all of the tasks","It limits labor to programmers, since only they contribute to the value of a system","It returns to the old factory, since production happens in one building once again"],"Terranova kullanıcıların ücretsiz emeğini gösterir. Crawford buna madenden etiketlemeye kadar zincirin gizlenen, düşük ücretli işçilerini ekler."],
 [22,"A critic says, “You show the costs, so you must be against technology.” What is the best reply?","Bir eleştirmen “Maliyetleri gösteriyorsun, demek teknolojiye karşısın” diyor. En iyi cevap hangisidir?",["Showing costs does not decide the matter for us; it makes an informed democratic debate possible","Showing costs decides the matter; a technology with any cost must be stopped at once","Showing costs is a private matter; the public should not be troubled with such details","Showing costs is a mistake; digital technology has no location and uses no resources"],"Belgelemek siyasi seçimi bizim yerimize yapmaz. “Maddesiz” sanılanı görünür kılarak demokratik tartışmayı mümkün kılar."]);
 </script>
+<script>
+FW({n:14,light:true,en:"Networked Publics",tr:"Ağ Kamuları: Mimari, Duygulanım ve Ampirik Gerçek",src:"boyd; Papacharissi; Bruns",
+big:"Çevrimiçi kamular nasıl oluşur? <b>danah boyd</b> platformun <b>mimarisine</b>, <b>Zizi Papacharissi</b> insanları bir araya getiren <b>ortak hisse</b>, <b>Axel Bruns</b> ise yankı odası ve filtre balonu iddialarının <b>kanıtına</b> bakar.",
+sec:[
+[1,"Networked Publics: Three Frameworks","Üç Çerçeveye Genel Bakış",[{h:["Çerçeve","Düşünür","Sorduğu şey"],r:[["<b>Structural Foundations</b>","danah boyd","Platformun mimarisi kamuyu nasıl biçimliyor?"],["<b>Affective Mobilization</b>","Zizi Papacharissi","İnsanları hangi his bir araya getiriyor?"],["<b>Empirical Evaluation</b>","Axel Bruns","Yaygın iddialar veriyle doğrulanıyor mu?"]]},"Kolayca: boyd <b>mekâna</b>, Papacharissi <b>hisse</b>, Bruns <b>kanıta</b> bakar. Üçü aynı soruyu cevaplamaz; aralarında bir iş bölümü vardır."]],
+[1,"Structural Foundations: The Dual Public Concept","boyd: Kamunun İki Anlamı",[{h:["Technical Platform Spaces","Imagined Human Collectives"],r:[["Platformun kurduğu teknik <b>mekân</b>","İnsanların kendini parçası saydığı, hayal edilen <b>topluluk</b>"]]},"<b>Networked public</b> bu ikisinin kesişimidir: hem bir yer hem bir topluluk. Sadece yazılıma ya da sadece insanlara bakan biri kavramın yarısını kaçırır."]],
+[1,"Four Technical Affordances","boyd: Platformu Tanımlayan Dört Özellik",[{h:["Özellik","Anlamı"],r:[["<b>Persistence</b>","Kalıcılık: söylenen kaybolmaz, kayıtlı kalır"],["<b>Replicability</b>","Kopyalanabilirlik: içerik çoğaltılıp başka yere taşınabilir"],["<b>Scalability</b>","Ölçeklenebilirlik: küçük bir paylaşım çok büyük bir kitleye ulaşabilir"],["<b>Searchability</b>","Aranabilirlik: içerik sonradan aranıp bulunabilir"]]},"Bunlar kullanıcının niyeti değil, <b>mimarinin sağladığı imkânlardır</b> (technical affordances). Yüz yüze bir sohbette söz uçar; burada kalır, kopyalanır, yayılır ve bulunur."]],
+[1,"Imagined Audience Gap & Context Collapse","boyd: Hayal Edilen Kitle Boşluğu ve Bağlam Çöküşü",[{h:["Imagined Audience","Actual Invisible Readers"],r:[["Yazarken zihnindeki kitle; bir <b>zihinsel model</b>","Gerçekte okuyan ama göremediğin çevrimiçi okurlar"]]},["<b>Imagined audience gap:</b> İkisi arasındaki farktır. Kime yazdığını sanıyorsun, kim okuyor?","<b>Context collapse:</b> Ayrı ayrı duran çevreler tek kitlede birleşir. Tek bir çevreye göre yazılmış söz hepsinin önüne çıkar.","Bu çöküş, kime ne söylenebileceğine dair <b>beklentileri</b> ve içeriğin <b>kalıcılığının</b> anlamını yeniden biçimler."]]],
+[1,"Shared Sentiment & Affect versus Emotion","Papacharissi: Ortak His, Affect ve Emotion",[{h:["Affect","Emotion"],r:[["<b>Pre-personal intensity:</b> kişisel bir ada bağlanmadan önceki yoğunluk","<b>Named feeling:</b> adı konmuş duygu"]]},["<b>Shared sentiment intensity:</b> Kamular ortak bir <b>program</b> etrafında değil, ortak <b>hisler</b> etrafında toplanır.","Sıra önemlidir: önce yoğunluk hissedilir, sonra ona “öfke” ya da “umut” gibi bir ad verilir."],"Neden önemli? İnsanların bir araya gelmesi için aynı görüşte olmaları şart değildir; aynı <b>yoğunluğu</b> paylaşmaları yeterli olabilir."]],
+[1,"Personal Connective Action & Ambient News Streams","Papacharissi: Bağlantısal Eylem ve Sürekli Haber Akışı",[["<b>Personal connective action:</b> Bireysel hikâyeler, merkezi bir kurumun koordinasyonu olmadan <b>birikip</b> ortak bir harekete dönüşür.","<b>Ambient news streams:</b> Haber, görüş ve his birbirinden ayrılmadan sürekli akar. Bu akışta neyin <b>görünür</b> olacağını affect belirler.","<b>Sınırı:</b> Affect bağlantısal eylemi başlatır ama bu eylem <b>kısa ömürlüdür</b>."],"Güçlü ve zayıf yanı aynı yerden gelir: merkez olmadığı için hızla büyür, onu taşıyan şey yoğunluk olduğu için kolayca söner."]],
+[1,"Echo Chamber Distinction","Bruns: Yankı Odası ve Filtre Balonu",[{h:["Echo Chamber","Filter Bubble"],r:[["Nedeni <b>insanların ağ seçimleri</b>: kiminle bağlantı kurduğun","Nedeni <b>algoritmalar</b>: sana neyin gösterildiği"]]},"<b>Karıştırma:</b> İkisi de “hep aynı görüşü duymak” gibi anlatılır ama <b>sorumlusu farklıdır</b>. Soruda “network choices” geçiyorsa echo chamber, “algorithms” geçiyorsa filter bubble."]],
+[1,"What the Evidence Shows","Bruns: Kanıt Ne Söylüyor?",[["<b>Diverse exposure reality:</b> Ampirik çalışmalar, internet kullanıcılarının sanılandan <b>daha geniş</b> bir içerik çeşitliliğiyle karşılaştığını gösterir.","<b>Offline homophily baseline:</b> Homophily, benzerlerle bir araya gelmektir. Çevrimdışı hayattaki bu süzme, platform kişiselleştirmesinin etkisinden <b>daha büyüktür</b>.","<b>Engagement over agreement:</b> Sıralama algoritmaları seni <b>onaylayan</b> içerikten çok, <b>kışkırtan</b> içeriği büyütür."],"<b>Sonuç:</b> Filter bubble anlatısının güçlü bir ampirik desteği yoktur. Sorun seni karşıt görüşten saklamak değil, tersine seni <b>kızdıracak</b> olanı öne çıkarmaktır."]],
+[1,"Theoretical Division of Labour","Kuramsal İş Bölümü",[{h:["Scholar","Analytical focus","Core mechanism","Key insight"],r:[["<b>danah boyd</b>","Platform architecture","Technical affordances","Context collapse beklentileri ve kalıcılığı yeniden biçimler"],["<b>Zizi Papacharissi</b>","Emotional alignment","Storytelling & intensity","Pre-personal affect, kısa ömürlü bağlantısal eylemi harekete geçirir"],["<b>Axel Bruns</b>","Empirical verification","Homophily baseline","Filter bubble anlatılarının güçlü ampirik desteği yoktur"]]},"Ezberlemeden ayır: <b>özellik ve kitle</b> geçiyorsa boyd, <b>his ve hikâye</b> geçiyorsa Papacharissi, <b>kanıt ve karşılaştırma</b> geçiyorsa Bruns."]]
+],
+terms:[],
+kc:[
+{k:"l",t:"Three Frameworks",tr:"Üç çerçeve",i:["boyd: platformun mimarisi","Papacharissi: ortak hissin gücü","Bruns: iddiaların ampirik kanıtı"],p:1,s:0},
+{k:"p",t:"danah boyd",tr:"Kim ne dedi",x:"Networked publics hem platformun kurduğu teknik mekândır hem de insanların parçası olduğunu hayal ettiği topluluktur.",p:1,s:1},
+{k:"l",t:"Four Technical Affordances",tr:"Dört teknik özellik",i:["Persistence: söylenen kalır","Replicability: kopyalanıp taşınır","Scalability: büyük kitleye ulaşabilir","Searchability: sonradan bulunur"],n:"Kullanıcının niyeti değil, mimarinin sağladığı imkânlardır.",p:1,s:2},
+{k:"c",t:"Imagined Audience Gap",tr:"Hayal edilen kitle boşluğu",a:{n:"Imagined Audience",x:"Yazarken zihnindeki kitle; bir zihinsel model."},b:{n:"Actual Readers",x:"Gerçekte okuyan, göremediğin çevrimiçi okurlar."},p:1,s:3},
+{k:"d",t:"Context Collapse",tr:"Bağlam çöküşü",x:"Ayrı çevreler tek kitlede birleşir; bir çevreye göre yazdığın söz hepsinin önüne çıkar.",n:"Beklentileri ve kalıcılığın anlamını yeniden biçimler. (boyd)",p:1,s:3},
+{k:"p",t:"Zizi Papacharissi",tr:"Kim ne dedi",x:"Kamular ortak bir program etrafında değil, ortak hisler etrafında toplanır. Onları harekete geçiren şey affect'tir.",p:1,s:4},
+{k:"c",t:"Affect vs. Emotion",tr:"Duygulanım ve duygu",a:{n:"Affect",x:"Kişisel bir ada bağlanmadan önceki yoğunluk (pre-personal intensity)."},b:{n:"Emotion",x:"Adı konmuş duygu (named feeling)."},n:"Önce yoğunluk gelir, sonra ad.",p:1,s:4},
+{k:"d",t:"Personal Connective Action",tr:"Kişisel bağlantısal eylem",x:"Bireysel hikâyeler, merkezi bir kurum koordine etmeden birikir ve ortak harekete dönüşür.",n:"Hızla büyür ama kısa ömürlüdür.",p:1,s:5},
+{k:"d",t:"Ambient News Streams",tr:"Sürekli haber akışı",x:"Haber, görüş ve his birbirinden ayrılmadan sürekli akar. Neyin görünür olacağını affect belirler.",p:1,s:5},
+{k:"p",t:"Axel Bruns",tr:"Kim ne dedi",x:"Filter bubble anlatısının güçlü ampirik desteği yoktur. Kullanıcılar sanılandan daha çeşitli içerikle karşılaşır.",p:1,s:7},
+{k:"c",t:"Echo Chamber vs. Filter Bubble",tr:"Yankı odası ve filtre balonu",a:{n:"Echo Chamber",x:"Nedeni insanların ağ seçimleridir: kiminle bağlandığın."},b:{n:"Filter Bubble",x:"Nedeni algoritmalardır: sana ne gösterildiği."},p:1,s:6},
+{k:"d",t:"Offline Homophily Baseline",tr:"Çevrimdışı benzerlik ölçütü",x:"Homophily, benzerlerle bir araya gelmektir. Günlük hayattaki bu süzme, platform kişiselleştirmesinin etkisinden büyüktür.",p:1,s:7},
+{k:"d",t:"Engagement Over Agreement",tr:"Onay değil etkileşim",x:"Sıralama algoritması seni onaylayan içerikten çok, kışkırtan içeriği büyütür. Çünkü ölçüsü hemfikir olman değil, tepki vermendir.",p:1,s:7},
+{k:"l",t:"Division of Labour",tr:"Kim, hangi mekanizmayla?",i:["boyd → technical affordances","Papacharissi → storytelling & intensity","Bruns → homophily baseline"],p:1,s:8}],
+match:[],tf:[],people:[],gr:[],fm:[],td:[],q1:[],q2:[]
+});
+FS("easy",14,
+[1,"Which four features define networked platforms in danah boyd's framework?","danah boyd'un çerçevesinde ağ platformlarını hangi dört özellik tanımlar?",["Persistence, replicability, scalability and searchability","Extraction, logistics, computation and disassembly","Technology, ownership, governance and business model","Environment, remoteness, secrecy and discourse"],"boyd'un dört teknik özelliği kalıcılık, kopyalanabilirlik, ölçeklenebilirlik ve aranabilirliktir. Diğer listeler W13 ve W11'deki başka konulara aittir.",2],
+[1,"What causes an “echo chamber,” in the distinction used by Axel Bruns?","Axel Bruns'ın kullandığı ayrıma göre “echo chamber”a ne neden olur?",["The network choices of people, who decide whom they connect with","The ranking algorithms, which decide what each person is shown","The storage systems, which keep old messages for a long time","The news agencies, which send the same report to all papers"],"Echo chamber insanların ağ seçimlerinden doğar. Algoritmaların neden olduğu durum ise filter bubble'dır.",6],
+[1,"How does Zizi Papacharissi describe affect, as opposed to emotion?","Zizi Papacharissi, emotion'dan farklı olarak affect'i nasıl tanımlar?",["As a pre-personal intensity that comes before a feeling is named","As a named feeling that a person can clearly describe to others","As a technical feature that keeps messages stored on a platform","As a false belief that disappears when the facts are explained"],"Affect, kişisel bir ada bağlanmadan önceki yoğunluktur. Adı konmuş duygu ise emotion'dır.",4],
+[1,"What is the “imagined audience” in boyd's work?","boyd'un çalışmasında “imagined audience” nedir?",["The mental model of readers that a person has while posting","The exact list of accounts that have opened a certain post","The group of advertisers that pays for the attention of users","The team of moderators that removes harmful posts every day"],"Imagined audience, paylaşım yaparken zihnimizdeki kitledir. Gerçekte okuyan görünmez okurlar bundan farklı olabilir.",3]);
+FS("medium",14,
+[1,"A student posts a joke for close friends, but teachers and relatives read it too. Which idea of boyd explains the problem?","Bir öğrenci yakın arkadaşları için şaka paylaşıyor ama öğretmenleri ve akrabaları da okuyor. Sorunu boyd'un hangi fikri açıklar?",["Context collapse, since separate social circles become one single audience","Filter bubble, since an algorithm has hidden the joke from close friends","Connective action, since relatives and teachers join a common campaign","Offline homophily, since the student meets only people who are similar"],"Context collapse'ta ayrı çevreler tek kitlede birleşir. Bir çevreye göre yazılmış söz, başka beklentileri olan kişilerin önüne çıkar.",3],
+[1,"Thousands of people share their own stories under one tag, although no organization leads them. How would Papacharissi read this?","Binlerce kişi, hiçbir örgüt yönetmediği halde aynı etiket altında kendi hikâyesini paylaşıyor. Papacharissi bunu nasıl okur?",["As connective action, since personal stories add up without central coordination","As classical organization, since each member follows the program of a leader","As an echo chamber, since the participants have never met anybody different","As a technical error, since tags were designed only for searching old posts"],"Personal connective action'da bireysel hikâyeler merkezi bir kurum olmadan birikir. İnsanları birleştiren ortak program değil, ortak histir.",5],
+[1,"A person complains: “I only hear my own opinion because I follow only people like me.” Which term fits, and why?","Biri “Sadece kendi görüşümü duyuyorum, çünkü hep bana benzeyenleri takip ediyorum” diyor. Hangi terim uyar, neden?",["Echo chamber, since the cause is the person's own choice of connections","Filter bubble, since the cause is an algorithm that selects the content","Context collapse, since the cause is an audience that has become mixed","Ambient stream, since the cause is news that never stops during the day"],"Neden kişinin kendi bağlantı seçimiyse echo chamber'dır. Neden algoritmanın seçimi olsaydı filter bubble olurdu.",6],
+[1,"A feed shows a user a post that makes her angry, not one that she agrees with. Which finding does this illustrate?","Bir akış, kullanıcıya katıldığı değil, onu kızdıran bir gönderiyi gösteriyor. Bu hangi bulguyu örnekler?",["Engagement over agreement, since ranking amplifies provoking material","Diverse exposure, since ranking always gives equal space to all views","Persistence, since the platform keeps each post for an unlimited time","Shared sentiment, since the user and the author have the same feeling"],"Sıralama algoritmaları onaylayan içerikten çok kışkırtan içeriği büyütür. Ölçü, hemfikir olmak değil tepki vermektir.",7]);
+FS("hard",14,
+[1,"Why does the “offline homophily baseline” weaken the filter bubble story for Bruns?","“Offline homophily baseline” Bruns için filter bubble anlatısını neden zayıflatır?",["Social filtering in everyday life is already stronger than the effect of personalization","Social filtering in everyday life has ended since most people now use digital platforms","Personalization is stronger than social filtering, so everyday life has become irrelevant","Personalization is illegal in most cases, so platforms cannot have any effect on people"],"İnsanlar günlük hayatta zaten benzerleriyle bir araya gelir ve bu süzme platform etkisinden büyüktür. Bu yüzden suçu yalnızca algoritmaya yüklemek kanıtla desteklenmez.",7],
+[1,"Which statement shows the division of labour between boyd, Papacharissi and Bruns correctly?","Hangi ifade boyd, Papacharissi ve Bruns arasındaki iş bölümünü doğru gösterir?",["boyd explains the architecture, Papacharissi the shared feeling and Bruns the evidence","boyd explains the shared feeling, Papacharissi the evidence and Bruns the architecture","boyd explains the evidence, Papacharissi the architecture and Bruns the shared feeling","boyd explains the filter bubble, Papacharissi the hardware and Bruns the business model"],"boyd platform mimarisine, Papacharissi duygusal ortaklığa, Bruns ise ampirik doğrulamaya odaklanır.",8],
+[1,"A movement grows very fast online and fades after a few weeks. How does Papacharissi's concept of affect explain both sides?","Bir hareket çevrimiçinde çok hızlı büyüyüp birkaç hafta sonra sönüyor. Papacharissi'nin affect kavramı iki yanı birden nasıl açıklar?",["Shared intensity connects people without an institution, but the action it drives is short-lived","Shared programs connect people through an institution, but their members soon forget the rules","Shared devices connect people through the hardware, but the batteries are soon out of energy","Shared evidence connects people through research, but the studies are soon replaced by others"],"Ortak yoğunluk, kurum olmadan insanları hızla bağlar. Ama affect'in harekete geçirdiği bağlantısal eylem kısa ömürlüdür.",5],
+[1,"Why is it not enough to study only the software of a “networked public,” for boyd?","boyd'a göre bir “networked public”in sadece yazılımını incelemek neden yetmez?",["It is at once a technical space and a collective that people imagine they belong to","It is only a feeling among people, and it has no connection with technical platforms","It is only a legal category, and it must be studied with the help of court decisions","It is at once a state institution and a company that owns all the cables of a region"],"Networked public iki anlamlıdır: teknik platform mekânı ve hayal edilen insan topluluğu. Sadece yazılıma bakmak kavramın yarısını kaçırır.",1]);
+</script>
 <script>const CRS={vize:{W,KC,GR,FM,TD,SIM,T2},final:FD};</script>
 <script>
 (function(){
@@ -16356,11 +16404,12 @@ function strip(s){return String(s).replace(/<[^>]+>/g,"")}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 const wl=n=>n<10?"W0"+n:"W"+n;
 const wn=n=>W.find(w=>w.n===+n);
+const nxP=n=>{const w=wn(n);return w&&!w.light};
 const rng=()=>wl(W[0].n)+"–"+wl(W[W.length-1].n);
 const pre=()=>crs==="final"?"f-":"";
 const SAYI=["","Bir","İki","Üç","Dört","Beş","Altı","Yedi","Sekiz","Dokuz"];
 const ref=(w,p)=>`<span class="ref">${wl(w)} · s.${p}</span>`;
-const refLink=(w,p)=>`<button class="ref ref-btn" data-act="tonote" data-w="${w}" data-p="${p}" title="Ayrıntılı notu aç">${wl(w)} · s.${p} →</button>`;
+const refLink=(w,p,s)=>`<button class="ref ref-btn" data-act="tonote" data-w="${w}" data-p="${p}" data-s="${s??""}" title="Ayrıntılı notu aç">${wl(w)} · s.${p} →</button>`;
 const lower=s=>strip(s).toLocaleLowerCase("tr");
 const mins=w=>Math.max(3,Math.round(strip(JSON.stringify(KC[w.n])).split(/\s+/).length/150));
 const KT={d:"Tanım",c:"Karşılaştırma",l:"Liste",p:"Kim ne dedi",u:"Slayt uyarısı"};
@@ -16390,7 +16439,7 @@ function setCrs(c){if(c===crs)return;crs=c;({W,KC,GR,FM,TD,SIM,T2}=CRS[c]);TERMS
 
 /* ---------- shared bits ---------- */
 function weekChips(cur,act){
-  return `<div class="chips" role="group" aria-label="Hafta seç">${W.map(w=>`<button class="chip" data-act="${act}" data-v="${w.n}" aria-pressed="${cur==w.n}">${wl(w.n)}</button>`).join("")}</div>`;
+  return `<div class="chips" role="group" aria-label="Hafta seç">${W.filter(w=>!w.light||act==="cweek"||act==="nweek").map(w=>`<button class="chip" data-act="${act}" data-v="${w.n}" aria-pressed="${cur==w.n}">${wl(w.n)}</button>`).join("")}</div>`;
 }
 function tbl(t){return `<div class="tbl-wrap"><table><thead><tr>${t.h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${t.r.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
 
@@ -16420,12 +16469,12 @@ function vHome(){
     <div class="weeks">${W.map(w=>`<article class="wk">
       <div class="wk-top"><span class="wk-n">${wl(w.n)}</span><span class="src">${esc(w.src)}</span></div>
       <div><h3>${w.en}</h3><p class="tr">${w.tr}</p></div>
-      <div class="wk-stats"><span>${KC[w.n].length} kart · ~${mins(w)} dk</span><span>${w.mcq.length} test sorusu</span></div>
+      <div class="wk-stats"><span>${KC[w.n].length} kart · ~${mins(w)} dk</span>${w.light?"":`<span>${w.mcq.length} test sorusu</span>`}</div>
       <div class="wk-acts">
         <button class="btn sm primary" data-act="go" data-view="cards" data-v="${w.n}">Kartlar</button>
         <button class="btn sm" data-act="go" data-view="notes" data-v="${w.n}">Not</button>
-        <button class="btn sm" data-act="go" data-view="practice" data-v="${w.n}">Alıştır</button>
-        <button class="btn sm" data-act="go" data-view="test" data-v="${w.n}">Test</button>
+        ${w.light?"":`<button class="btn sm" data-act="go" data-view="practice" data-v="${w.n}">Alıştır</button>
+        <button class="btn sm" data-act="go" data-view="test" data-v="${w.n}">Test</button>`}
       </div></article>`).join("")}</div>
   </section>`;
 }
@@ -16447,7 +16496,7 @@ function vCards(){
     <div class="big"><p class="eyebrow">Büyük resim</p><p>${w.big}</p></div>
   </div>
   <div class="kgrid">${KC[w.n].map(c=>kcard(w,c)).join("")}</div>
-  <div class="row">${wn(w.n-1)?`<button class="btn" data-act="cweek" data-v="${w.n-1}">← ${wl(w.n-1)}</button>`:""}<button class="btn primary" data-act="go" data-view="practice" data-v="${w.n}">${wl(w.n)} alıştırmaları</button>${wn(w.n+1)?`<button class="btn" data-act="cweek" data-v="${w.n+1}">${wl(w.n+1)} →</button>`:""}</div>`;
+  <div class="row">${wn(w.n-1)?`<button class="btn" data-act="cweek" data-v="${w.n-1}">← ${wl(w.n-1)}</button>`:""}${w.light?`<button class="btn primary" data-act="go" data-view="notes" data-v="${w.n}">${wl(w.n)} ayrıntılı notu</button>`:`<button class="btn primary" data-act="go" data-view="practice" data-v="${w.n}">${wl(w.n)} alıştırmaları</button>`}${wn(w.n+1)?`<button class="btn" data-act="cweek" data-v="${w.n+1}">${wl(w.n+1)} →</button>`:""}</div>`;
 }
 
 function kcard(w,c){
@@ -16461,7 +16510,7 @@ function kcard(w,c){
     <div class="kq-head"><h3>${c.t}</h3>${c.k==="p"||c.k==="u"?"":`<p class="kq-tr">${c.tr}</p>`}</div>
     ${body}
     ${c.n?`<p class="kq-n">${c.n}</p>`:""}
-    <button class="ref ref-btn kq-ref" data-act="tonote" data-w="${w.n}" data-p="${c.p}" title="Ayrıntılı notu aç">${wl(w.n)} · s.${c.p} →</button>
+    <button class="ref ref-btn kq-ref" data-act="tonote" data-w="${w.n}" data-p="${c.p}" data-s="${c.s??""}" title="Ayrıntılı notu aç">${wl(w.n)} · s.${c.p} →</button>
   </article>`;
 }
 
@@ -16584,7 +16633,7 @@ function vTips(){
       <div class="tip-h"><div><h3>${c.t}</h3><p class="kq-tr">${c.tr}</p></div>${refLink(w.n,c.p)}</div>
       ${c.who?`<span class="fm-who">${c.who}</span>`:""}
       <div class="fm-x">${c.x.split(/(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ“(])/).map(t=>`<p>${t}</p>`).join("")}</div></article>`).join("")}</div>
-    <div class="row"><button class="btn primary" data-act="gogr" data-v="${w.n}">${wl(w.n)} Grupla'ya git</button>${wn(w.n+1)?`<button class="btn" data-act="tipw" data-v="${w.n+1}">${wl(w.n+1)} →</button>`:""}</div>`;
+    <div class="row"><button class="btn primary" data-act="gogr" data-v="${w.n}">${wl(w.n)} Grupla'ya git</button>${nxP(w.n+1)?`<button class="btn" data-act="tipw" data-v="${w.n+1}">${wl(w.n+1)} →</button>`:""}</div>`;
 }
 
 /* ---------- test ---------- */
@@ -16604,11 +16653,11 @@ function vTest(){
         <div class="row"><button class="btn primary" data-act="tstart" data-v="1">Test 1 · ${w.mcq.length} soru</button>
         <button class="btn primary" data-act="tstart" data-v="2">Test 2 · ${w.mcq2.length} soru</button></div></div>
       <div class="panel stack" style="align-items:flex-start">
-        <p class="lbl">Sınav simülasyonu</p><h2>Tüm haftalar · 20'şer soru</h2>
+        <p class="lbl">Sınav simülasyonu</p><h2>Tüm haftalar · ${SIM.easy.length} soruluk 3 test</h2>
         <p class="muted">Üç ayrı test var. Kolay: kavram ve isim tanıma. Orta: kavramları karşılaştırma ve ilişkilendirme. Zor: senaryo ve ince ayrımlar. Her cevaptan sonra açıklama görürsün. Süre yok.</p>
-        <div class="row"><button class="btn lv-easy" data-act="simgo" data-v="easy">Kolay · 20 soru</button>
-        <button class="btn lv-medium" data-act="simgo" data-v="medium">Orta · 20 soru</button>
-        <button class="btn lv-hard" data-act="simgo" data-v="hard">Zor · 20 soru</button></div></div></div>`;
+        <div class="row"><button class="btn lv-easy" data-act="simgo" data-v="easy">Kolay · ${SIM.easy.length} soru</button>
+        <button class="btn lv-medium" data-act="simgo" data-v="medium">Orta · ${SIM.medium.length} soru</button>
+        <button class="btn lv-hard" data-act="simgo" data-v="hard">Zor · ${SIM.hard.length} soru</button></div></div></div>`;
   }
   if(T.done)return testResult();
   const id=T.qs[T.i],q=QS[id],a=T.ans[id];
@@ -16653,7 +16702,7 @@ function vPeople(){
 /* ---------- glossary (by week, slide order) ---------- */
 function vGlossary(){
   return `<div class="stack"><h1>Sözlük</h1><p class="lead">${TERMS.length} terim, haftalara ve slayt sırasına göre; İngilizce ve Türkçe karşılıklarıyla.</p>
-    <div class="chips" role="group" aria-label="Haftaya git">${W.map(w=>`<button class="chip" data-act="jump" data-v="g-${w.n}">${wl(w.n)}</button>`).join("")}</div>
+    <div class="chips" role="group" aria-label="Haftaya git">${W.filter(w=>w.cards.length).map(w=>`<button class="chip" data-act="jump" data-v="g-${w.n}">${wl(w.n)}</button>`).join("")}</div>
     <input class="searchbox" id="gl-q" type="search" placeholder="Terim ara…" value="${esc(ui.gq)}" autocomplete="off"></div>
     <div id="gl-body">${glBody()}</div>`;
 }
@@ -16858,7 +16907,7 @@ function gDone(){const G=ui.gm,st=G.mixed?{boss:GMIX.boss}:GAME[G.w];
     <p>Doğru: <b>${G.stats.ok}</b> · Yanlış: <b>${G.stats.bad}</b></p>
     <div class="row"><button class="btn primary" data-act="gmrestart">${G.mixed?"Tekrar oyna":"Haftayı tekrar oyna"}</button><button class="btn ghost" data-act="gmquit">Oyun menüsü</button></div></div>
     ${wr.length?`<h2>Yanlış yaptıkların</h2><div class="review">${wr.map(id=>{const q=QS[id];return `<div class="rv bad"><span class="q">${q.q}</span>
-      <span><span class="lbl">Doğru cevap</span><br>${q.o[q.a]}</span><span class="muted">${q.e}</span>${refLink(q.w,q.p)}</div>`}).join("")}</div>`:`<p class="muted">Hiç yanlış yapmadın, harika!</p>`}`}
+      <span><span class="lbl">Doğru cevap</span><br>${q.o[q.a]}</span><span class="muted">${q.e}</span>${refLink(q.w,q.p,q.s)}</div>`}).join("")}</div>`:`<p class="muted">Hiç yanlış yapmadın, harika!</p>`}`}
 function gModal(){const G=ui.gm,m=G.modal;
   if(m==="tutview"){const q=QS[G.cur],ww=G.mixed?q.w:G.w,si=G.boss?gStageOf(ww,q.p):G.si,s=GAME[ww].stages[si];
     return `<div class="gm-modal" role="dialog" aria-label="Konu anlatımı"><div class="gm-box wide"><div class="row" style="justify-content:space-between"><div><p class="lbl">📖 Konu anlatımı · ${wl(ww)} · Aşama ${si+1}</p><h2>${s.en}</h2></div><button class="btn sm" data-act="gmclose">Kapat ✕</button></div>
@@ -16935,7 +16984,7 @@ function vTactic(){
   <p class="muted" style="font-size:.88rem;margin-top:-6px">Kavram → kökte görebileceğin ipucu kelime. ⚠️ = karışabilecek tuzak ikilisi.</p>
   ${weekChips(ui.tkw,"tkw")}
   <div class="tk-dict">${d.map(g=>`<section class="tk-g"><h3>${g.who}</h3><ul>${g.i.map(([t,c,tr,pair,p])=>`<li><span class="tk-t">${pair?"⚠️ ":""}${t}</span>${c?`<span class="tk-c">→ <b>${c}</b> <small>${tr}</small></span>`:""}</li>`).join("")}</ul></section>`).join("")}</div>
-  ${wn(ui.tkw+1)?`<div class="row"><button class="btn" data-act="tkw" data-v="${ui.tkw+1}">${wl(ui.tkw+1)} →</button></div>`:""}`;
+  ${nxP(ui.tkw+1)?`<div class="row"><button class="btn" data-act="tkw" data-v="${ui.tkw+1}">${wl(ui.tkw+1)} →</button></div>`:""}`;
 }
 
 /* ---------- giriş ekranı ---------- */
@@ -16988,7 +17037,7 @@ const A={
   simgo:(el)=>{const l=el.dataset.v||"medium";newTest("sim",simIds(l));ui.t.lv=l;go("test")},
   cweek:t=>{ui.cw=+t.dataset.v;render();window.scrollTo(0,0)},
   call:()=>{ui.cw=null;render();window.scrollTo(0,0)},
-  tonote:t=>{const w=wn(t.dataset.w);ui.jump="s-"+w.n+"-"+secByPage(w,parseInt(t.dataset.p,10));go("notes",w.n)},
+  tonote:t=>{const w=wn(t.dataset.w);ui.jump="s-"+w.n+"-"+(t.dataset.s?+t.dataset.s:secByPage(w,parseInt(t.dataset.p,10)));go("notes",w.n)},
   nweek:t=>{ui.week=+t.dataset.v;ui.nq="";render();window.scrollTo(0,0)},
   jump:t=>{const el=document.getElementById(t.dataset.v);if(el)el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"})},
   pweek:t=>{ui.pw=+t.dataset.v;ui.tf=null;if(ui.g&&!ui.g.mixed)ui.g=null;render()},
